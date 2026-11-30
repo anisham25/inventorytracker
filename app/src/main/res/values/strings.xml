@@ -1,0 +1,88 @@
+<resources>
+    <string name="app_name">Creset Inventory</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_stock">Stock</string>
+    <string name="nav_log">Log</string>
+    <string name="nav_history">History</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Inventory</string>
+    <string name="total_on_hand">Total on hand</string>
+    <string name="below_reorder">Below reorder point</string>
+    <string name="products_header">Products</string>
+    <string name="log_stock">Log stock</string>
+    <string name="empty_products_title">No products yet</string>
+    <string name="empty_products_body">Add Creset\'s products to start tracking stock, or import the counts from the current spreadsheet.</string>
+    <string name="add_product">Add product</string>
+    <string name="import_csv">Import spreadsheet (CSV)</string>
+    <string name="load_sample">Load sample data</string>
+    <string name="check_now">Run low-stock check now</string>
+    <string name="cd_alerts">Run low-stock check</string>
+    <string name="cd_more">More options</string>
+
+    <!-- Status badges -->
+    <string name="status_ok">In stock</string>
+    <string name="status_near">Near limit</string>
+    <string name="status_low">Low stock</string>
+    <string name="status_out">Out of stock</string>
+
+    <!-- Log screen -->
+    <string name="log_title">Log stock</string>
+    <string name="stock_in">Stock in</string>
+    <string name="stock_out">Stock out</string>
+    <string name="product">Product</string>
+    <string name="quantity">Quantity</string>
+    <string name="units">units</string>
+    <string name="custom">Custom</string>
+    <string name="reason">Reason</string>
+    <string name="note_optional">Note (optional)</string>
+    <string name="note_hint">e.g. Batch #12 from co-packer</string>
+    <string name="on_hand">On hand</string>
+    <string name="after_saving">After saving</string>
+    <string name="save_change">Save change</string>
+    <string name="offline_footnote">Saved to this phone · works offline</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_decrease">Decrease quantity</string>
+    <string name="cd_increase">Increase quantity</string>
+    <string name="no_products_to_log">Add a product on the Stock tab first.</string>
+
+    <!-- History -->
+    <string name="history_title">History</string>
+    <string name="filter_all">All</string>
+    <string name="all_products">All products</string>
+    <string name="range_7">Last 7 days</string>
+    <string name="range_30">Last 30 days</string>
+    <string name="range_all">All time</string>
+    <string name="empty_history">No stock changes match these filters yet.</string>
+
+    <!-- Product dialog -->
+    <string name="product_name">Product name</string>
+    <string name="reorder_point">Reorder point (units)</string>
+    <string name="reorder_point_help">Products below this number are flagged as low stock.</string>
+    <string name="starting_stock">Units on hand now (optional)</string>
+    <string name="edit_product">Edit product</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="delete_product_title">Delete this product?</string>
+    <string name="delete_product_body">This also deletes its whole stock history. This can\'t be undone.</string>
+
+    <!-- Login -->
+    <string name="welcome_name">Welcome, %1$s!</string>
+    <string name="welcome_generic">Welcome!</string>
+    <string name="sign_in">Sign in</string>
+    <string name="sign_out">Sign out</string>
+    <string name="login_subtitle">Sign in to track Creset\'s stock</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="no_account_hint">Need an account? Ask a Creset admin to add you.</string>
+    <string name="your_name">Your name</string>
+    <string name="ask_name_title">What\'s your name?</string>
+    <string name="ask_name_body">It\'s shown on the dashboard and on every stock change you log.</string>
+
+    <!-- Notifications -->
+    <string name="channel_name">Low-stock alerts</string>
+    <string name="channel_description">Daily alert when a product drops below the critical stock level.</string>
+</resources>

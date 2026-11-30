@@ -1,0 +1,88 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Light-only theme so the app always matches the mockups. -->
+    <style name="Base.Theme.Creset" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/creset_primary</item>
+        <item name="colorOnPrimary">@color/creset_on_primary</item>
+        <item name="colorPrimaryContainer">@color/creset_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/creset_on_primary_container</item>
+        <item name="colorSecondaryContainer">@color/creset_primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/creset_on_primary_container</item>
+        <item name="colorSurface">@color/creset_surface</item>
+        <item name="colorOnSurface">@color/creset_text</item>
+        <item name="colorOnSurfaceVariant">@color/creset_muted</item>
+        <item name="colorOutline">@color/creset_outline_strong</item>
+        <item name="colorError">@color/status_low</item>
+        <item name="android:colorBackground">@color/creset_surface</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <style name="Theme.Creset" parent="Base.Theme.Creset" />
+
+    <!-- Text styles -->
+    <style name="TextAppearance.Creset.ScreenTitle" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/creset_text</item>
+    </style>
+
+    <style name="TextAppearance.Creset.Overline" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.06</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/creset_muted</item>
+    </style>
+
+    <style name="TextAppearance.Creset.Secondary" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/creset_muted</item>
+    </style>
+
+    <!-- Card with the thin outline used throughout the mockups -->
+    <style name="Widget.Creset.Card" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardBackgroundColor">@color/creset_card</item>
+        <item name="strokeColor">@color/creset_outline</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">0dp</item>
+    </style>
+
+    <!-- Small rounded status badge ("In stock", "Near limit", "Low stock") -->
+    <style name="Widget.Creset.StatusBadge" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">22dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:paddingEnd">8dp</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:background">@drawable/bg_badge</item>
+    </style>
+
+    <!-- Quick-add buttons (+24, +100 ...) -->
+    <style name="Widget.Creset.QuickButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minWidth">0dp</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:layout_height">40dp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="strokeColor">@color/creset_outline</item>
+    </style>
+
+    <!-- Round tonal +/- stepper buttons -->
+    <style name="Widget.Creset.StepperButton" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:layout_width">56dp</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:padding">0dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="cornerRadius">28dp</item>
+        <item name="iconPadding">0dp</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconSize">24dp</item>
+        <item name="iconTint">@color/creset_on_primary_container</item>
+        <item name="backgroundTint">@color/creset_primary_container</item>
+    </style>
+</resources>

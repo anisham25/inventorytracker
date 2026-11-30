@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/action_add_product" android:title="@string/add_product" />
+    <item android:id="@+id/action_import" android:title="@string/import_csv" />
+    <item android:id="@+id/action_check_now" android:title="@string/check_now" />
+    <item android:id="@+id/action_sample" android:title="@string/load_sample" />
+    <item android:id="@+id/action_sign_out" android:title="@string/sign_out" />
+</menu>

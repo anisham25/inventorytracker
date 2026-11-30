@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palette from the Creset mockups -->
+    <color name="creset_primary">#FF0F5E7A</color>
+    <color name="creset_on_primary">#FFFFFFFF</color>
+    <color name="creset_primary_container">#FFCFE8F2</color>
+    <color name="creset_on_primary_container">#FF063646</color>
+
+    <color name="creset_surface">#FFF6F9FB</color>
+    <color name="creset_card">#FFFFFFFF</color>
+    <color name="creset_outline">#FFE1E7EC</color>
+    <color name="creset_outline_strong">#FF9AA7B1</color>
+    <color name="creset_text">#FF14212B</color>
+    <color name="creset_muted">#FF5D6B76</color>
+    <color name="creset_nav_bg">#FFEAF1F5</color>
+    <color name="creset_track">#FFE8EDF1</color>
+    <color name="creset_neutral_chip">#FFEEF2F5</color>
+    <color name="creset_segment_bg">#FFE6ECF0</color>
+
+    <color name="status_low">#FFB3261E</color>
+    <color name="status_low_bg">#FFFCE4E2</color>
+    <color name="status_low_border">#FFF2B8B5</color>
+    <color name="status_near">#FF8A5A00</color>
+    <color name="status_near_bg">#FFFDEFCF</color>
+    <color name="status_ok">#FF1E6B3A</color>
+    <color name="status_ok_bg">#FFDDF2E3</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
